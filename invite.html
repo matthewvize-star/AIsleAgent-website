@@ -1,0 +1,15 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join a household on AisleAgent</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:520px;margin:40px auto;padding:0 20px;text-align:center">
+<h1>Join a household on AisleAgent</h1>
+<p>Tap below to install the app, then sign in with Google and enter your invite code.</p>
+<p style="font-size:28px;letter-spacing:3px;font-weight:800" id="code"></p>
+<p><a id="play" href="https://play.google.com/store/apps/details?id=app.aisleagent.shopping"
+ style="display:inline-block;padding:14px 22px;background:#146B46;color:#fff;border-radius:12px;text-decoration:none;font-weight:700">Get AisleAgent on Google Play</a></p>
+<p>Already installed? Open AisleAgent and enter the code above in Household sharing.</p>
+<script>
+var c=(new URLSearchParams(location.search).get('code')||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+document.getElementById('code').textContent=c;
+if(c)document.getElementById('play').href+='&referrer='+encodeURIComponent('invite='+c);
+</script></body></html>
