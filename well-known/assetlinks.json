@@ -1,0 +1,12 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.aisleagent.shopping",
+    "sha256_cert_fingerprints": [
+      "0A:38:A3:44:76:21:9A:83:02:1E:86:9F:45:1F:40:E7:47:A0:60:DC:E6:89:63:B1:0A:E4:BF:1E:71:E3:D6",
+      "C4:66:49:89:2A:E3:89:2B:7E:D3:7B:0D:C4:52:D6:B0:18:0D:DA:DB:41:6C:CD:4F:36:DF:D9:53:AC:FD:46:98",
+      "E0:7C:84:B7:EA:38:41:1B:F2:39:35:C9:13:4B:D0:A6:67:CA:24:C4:CE:A6:11:2E:DF:FB:3B:7E:44:7B:0A:5C"
+    ]
+  }
+}]
