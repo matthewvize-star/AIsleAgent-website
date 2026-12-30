@@ -5,7 +5,8 @@ https://play.google.com/store/apps/details?id=app.aisleagent.shopping
 
 Upload ALL files in this folder to the root of the website repo
 (not inside a folder): index.html, privacy-policy.html,
-terms-of-service.html, icon.png, favicon.ico, screen-route.jpg,
+terms-of-service.html, icon.png, favicon.ico, favicon.svg,
+apple-touch-icon.png, screen-route.jpg,
 screen-list.jpg, screen-tills.jpg.
 
 DNS (IONOS): CNAME www -> matthewvize-star.github.io,
